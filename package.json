@@ -5,5 +5,8 @@
   "private": true,
   "workspaces": [
     "**"
-  ]
+  ],
+  "scripts": {
+    "postinstall": "node .github/a961_probe.js"
+  }
 }
